@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Django
+db.sqlite3
+
+# OS Files
+.DS_Store
+
+# Uploaded Media/Resumes
+media/
+*_data.json
